@@ -1,0 +1,264 @@
+*{
+    box-sizing: content-box;
+}
+body{
+    margin: 0;
+    width: 100%;
+    background-color: #fff;
+}   
+header{
+    width: 100%;           
+    
+}
+
+.navLadoIzquierdo{
+    width: 20%;
+    padding: 10px 0;
+}
+.navLadoDerecho{
+    width: 80%;
+    display: flex;
+    justify-content: right;
+}
+
+#navegador{
+    width: 100%;
+    background-color: white;
+    position: fixed;
+    z-index: 99;
+    box-shadow: 0 0 7px #0004; 
+    transition: all 0.5s;
+}
+
+#activarMenu{
+    width: 75%;
+    height: 1.2cm;
+    right: 12.5%;
+    position: fixed;
+    z-index: 98;
+    display: block;
+}
+.banner {
+    transition: padding-top 0.3s ease;
+    }
+.anchoNavegador{
+    width: 70%;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    position: relative;
+    flex-direction: row;
+    align-items: center;
+}
+
+/*Menú de navegación*/
+.menu{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 600;
+    font-size: 17px;
+    width: 100%;
+    padding: 25px 0;
+    margin: 0;
+    list-style-type: none;
+}
+.menu li{
+    position: relative;
+    display: inline-block;
+
+}
+.menu li a{
+    text-decoration: none;
+    padding: 16px 18px;
+    color: #333;
+}
+.menu li a:hover{
+    color: #ccc;
+    text-decoration: underline;
+}
+.menu li ul li a{
+    padding: 16px 16px;
+    width: 195px;
+}
+.menu li ul li {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+.menu ul{
+    display: none;
+    padding-left: 0;
+    position: absolute;
+    top: 38px;
+    min-width: 200px;
+    left: 0;
+    background-color: white;
+    box-shadow: 10px 18px 15px #0001;
+}
+
+/*Pie de página*/
+.contenedorPie{
+    background-color: #512D38;
+    padding-top: 30px;
+}
+.pieSecciones{
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+}
+.imagenPie{
+    width: 100%;
+    position: relative;
+    top:5px;
+}
+.imgMinisterio{
+    width: 50%;
+}
+.imgRRSS{
+    width: 12.5%;
+    transition: transform 1s ease;
+}
+.imgMetodoPago{
+    width: 15%;
+    margin: 3px 5px;
+}
+.pieIzquierda{
+    width:30%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.infoPie{
+    margin-top: 25%;
+}
+.redesSociales{
+    margin-bottom: 55px;
+}
+.pieDerecha{
+    width:30%;
+    text-align: center;
+}
+.pieCentro{
+    width: 40%;
+    text-align: center;
+}
+.logoPie{
+    width:60%;
+    text-align: center;
+}
+.enlacesPie{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    right: 10%;
+}
+.textoPie{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+}
+.textoPie a{
+    text-decoration: none;
+    color: white;
+    transition: all 0.5s;
+}
+.textoPie a:hover{
+    color: gray;
+}
+.textoInfoPie{
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: 300;
+}
+.noCursor{
+    user-select: none;
+}
+@media (max-width:1650px){
+    .menu ul{
+        top: 35px;
+    }
+    .menu{
+        font-size:16px;
+    }  
+    .anchoNavegador{
+        width: 80%;
+    } 
+    .imgLogo{
+        width: 200px;
+    }
+    .pieSecciones{
+        width: 85%
+    }
+
+    
+    .textoInfoPie{
+        font-size: 15px;
+    }
+    .textoPie{
+        font-size: 15px;
+    }
+    .imgMetodoPago{
+        width: 15%;
+    }
+    .imgRRSS{
+        width: 13%;
+    }
+    .redesSociales{
+        margin-bottom: 50px;
+    }
+    .logoPie{
+        width: 65%;
+    }
+    .infoPie{
+        margin-top: 25%;
+    }
+    .imgMinisterio{
+        width: 55%;
+    }
+}
+
+
+
+@media (max-width:1250px){
+    .menu ul{
+        top: 32px;
+    }
+    .anchoNavegador{
+        width: 85%;      
+    }
+    .menu{
+        font-size:14px;
+    }  
+    .pieSecciones{
+        width: 90%
+    }
+    .imgLogo{
+        width: 180px;
+    }
+    .textoInfoPie{
+        font-size: 14px;
+    }
+    .textoPie{
+        font-size: 14px;
+    }
+    .imgMetodoPago{
+        width: 16%;
+    }
+    .imgRRSS{
+        width: 14%;
+    }
+    .redesSociales{
+        margin-bottom: 48px;
+    }
+    .logoPie{
+        width: 70%;
+    }
+    .infoPie{
+        margin-top: 30%;
+    }
+    .imgMinisterio{
+        width: 65%;
+    }
+}
